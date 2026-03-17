@@ -1,16 +1,21 @@
-# React + Vite
+// Currículo - Beatriz 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto de **currículo online** desenvolvido em **React (JavaScript)**, com foco em organização e apresentação profissional.  
+O objetivo é aplicar conceitos de **Front‑End** enquanto apresento minha formação, experiências e competências na área da saúde e tecnologia.
 
-Currently, two official plugins are available:
+// Apresentar meu perfil profissional como **Tecnóloga em Radiologia** e **desenvolvedora Front‑End em formação**, unindo habilidades técnicas da área da saúde com conhecimentos em **HTML, CSS, JavaScript e React**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+// Tecnologias utilizadas
 
-## React Compiler
+*   React
+*   JavaScript
+*   HTML
+*   CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 Links
 
-## Expanding the ESLint configuration
+*   Lattes: <https://lattes.cnpq.br/3347615674168513>
+*   LinkedIn: <https://www.linkedin.com/in/beatriz-oliveira-841aa222a>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+*   https://meu-cv-alpha.vercel.app/
