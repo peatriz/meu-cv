@@ -1,0 +1,63 @@
+/* =========
+   Base & Tema
+   ========= */
+:root {
+  --bg: #f6f7fb;        /* fundo clarinho */
+  --panel: #ffffff;     /* cartões/painel */
+  --text: #0f172a;      /* texto principal (slate-900) */
+  --muted: #64748b;     /* texto secundário (slate-500) */
+  --accent: #1e3a8a;    /* azul escuro para títulos */
+  --border: #e5e7eb;    /* borda suave */
+  --link: #0ea5e9;      /* links */
+  --link-hover: #0284c7;
+  --shadow: 0 10px 20px rgba(2, 6, 23, 0.06);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, "Helvetica Neue", Arial, "Noto Sans";
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========
+   Layout CV
+   ========= */
+.cv {
+  width: 100%;
+  max-width: 960px;
+  margin: 40px auto;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 28px;
+}
+
+header.cv-header h1 {
+  margin: 0 0 6px;
+  font-size: clamp(24px, 4vw, 32px);
+  letter-spacing: 0.2px;
+}
+
+.cv-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
